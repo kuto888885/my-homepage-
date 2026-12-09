@@ -142,6 +142,30 @@ const setupMagneticButtons = () => {
     });
 };
 
+// ===== 6. オーロラ背景のゆるやかなスクロール連動（色相は崩さず奥行きのみ演出） =====
+const setupAuroraParallax = () => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const orbs = document.querySelectorAll('.aurora-orb');
+    if (!orbs.length) return;
+
+    let ticking = false;
+    const update = () => {
+        const scrollY = window.scrollY;
+        orbs.forEach((orb, idx) => {
+            const speed = (idx % 2 === 0 ? 0.04 : -0.035) * (idx + 1);
+            orb.style.marginTop = `${(scrollY * speed).toFixed(1)}px`;
+        });
+        ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            window.requestAnimationFrame(update);
+            ticking = true;
+        }
+    }, { passive: true });
+};
+
 // ===== 初期化 =====
 document.addEventListener('DOMContentLoaded', () => {
     setupReveal();
@@ -149,5 +173,6 @@ document.addEventListener('DOMContentLoaded', () => {
     setupHeader();
     setupSmoothScroll();
     setupMagneticButtons();
-    console.log('ODAKUTO Portfolio v4.0 Active');
+    setupAuroraParallax();
+    console.log('ODAKUTO Portfolio — Vivid Bright Editorial Active');
 });
