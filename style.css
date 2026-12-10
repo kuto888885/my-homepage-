@@ -179,10 +179,57 @@ body {
     letter-spacing: 0.08em;
 }
 
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
 .modern-nav {
     display: flex;
-    gap: 34px;
+    gap: 32px;
     align-items: center;
+}
+
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: rgba(255, 255, 255, 0.35);
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--ink-subtle);
+    cursor: pointer;
+    padding: 2px 4px;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.lang-btn:hover {
+    color: var(--ink-main);
+}
+
+.lang-btn.active {
+    color: var(--ink-main);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+    text-decoration-color: var(--c-coral);
+}
+
+.lang-sep {
+    font-size: 0.72rem;
+    color: var(--line-strong);
+    user-select: none;
 }
 
 .modern-nav a {
@@ -322,8 +369,8 @@ body {
     width: 100%;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1.3fr 0.95fr;
-    gap: 72px;
+    grid-template-columns: 1.38fr 0.9fr;
+    gap: 64px;
     align-items: center;
 }
 
@@ -335,9 +382,9 @@ body {
 
 .hero-title {
     font-family: var(--font-sans);
-    font-size: clamp(3.5rem, 8vw, 6.4rem);
+    font-size: clamp(4.2rem, 9.6vw, 8rem);
     font-weight: 700;
-    line-height: 1.0;
+    line-height: 0.96;
     letter-spacing: 0.02em;
     color: var(--ink-main);
     margin-bottom: 0;
@@ -350,9 +397,9 @@ body {
 .hero-title-ja {
     display: block;
     font-family: var(--font-sans);
-    font-size: clamp(1.1rem, 2.5vw, 1.55rem);
+    font-size: clamp(1.5rem, 3.2vw, 2.2rem);
     font-weight: 700;
-    letter-spacing: 0.32em;
+    letter-spacing: 0.3em;
     color: var(--ink-muted);
     margin-top: 22px;
     opacity: 0;

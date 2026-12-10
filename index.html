@@ -24,7 +24,7 @@
     <link rel="icon" href="images/favicon.png?v=2" type="image/png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=2">
 
-    <link rel="stylesheet" href="style.css?v=40">
+    <link rel="stylesheet" href="style.css?v=43">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
@@ -42,14 +42,21 @@
     <header class="modern-header">
         <div class="header-inner">
             <a href="#home" class="modern-logo">ODAKUTO.</a>
-            <nav class="modern-nav">
-                <a href="#about">Profile</a>
-                <a href="#services">Services</a>
-                <a href="#timeline">History</a>
-                <a href="#work">Work</a>
-                <a href="#news">News</a>
-                <a href="#contact" class="contact-btn">Contact</a>
-            </nav>
+            <div class="header-right">
+                <nav class="modern-nav">
+                    <a href="#about">Profile</a>
+                    <a href="#services">Services</a>
+                    <a href="#timeline">History</a>
+                    <a href="#work">Work</a>
+                    <a href="#news">News</a>
+                    <a href="#contact" class="contact-btn">Contact</a>
+                </nav>
+                <div class="lang-switch" role="group" aria-label="Language switcher">
+                    <button type="button" class="lang-btn active" data-lang="ja" aria-pressed="true">JP</button>
+                    <span class="lang-sep">/</span>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+            </div>
         </div>
     </header>
 
@@ -60,10 +67,10 @@
 
                 <h1 class="hero-title">
                     ODAKUTO
-                    <span class="hero-title-ja">小田 空音</span>
+                    <span class="hero-title-ja" data-i18n="hero.name">小田 空音</span>
                 </h1>
                 <div class="hero-divider"></div>
-                <p class="hero-subtitle">NITKC Electronic Engineering Student <br class="mobile-br">& Entrepreneurship Club President</p>
+                <p class="hero-subtitle" data-i18n-html="hero.subtitle">NITKC Electronic Engineering Student <br class="mobile-br">&amp; Entrepreneurship Club President</p>
                 <div class="hero-socials">
                     <a href="https://github.com/kuto888885" target="_blank" title="GitHub"><i
                             class="fa-brands fa-github"></i></a>
@@ -98,34 +105,34 @@
                     <div class="modern-grid profile-data" style="margin-bottom:0;">
                         <div class="data-block">
                             <span class="data-label">Age</span>
-                            <span class="data-value">18歳</span>
+                            <span class="data-value" data-i18n="profile.age">18歳</span>
                         </div>
                         <div class="data-block">
                             <span class="data-label">Origin</span>
-                            <span class="data-value">新潟県 新潟市</span>
+                            <span class="data-value" data-i18n="profile.origin">新潟県 新潟市</span>
                         </div>
                         <div class="data-block">
-                            <span class="data-label">School & Major</span>
-                            <span class="data-value">釧路工業高等専門学校<br>電子工学分野3年</span>
+                            <span class="data-label">School &amp; Major</span>
+                            <span class="data-value" data-i18n-html="profile.school">釧路工業高等専門学校<br>電子工学分野3年</span>
                         </div>
                         <div class="data-block">
                             <span class="data-label">Organization</span>
-                            <span class="data-value">アントレプレナーシップ部<br>部長</span>
+                            <span class="data-value" data-i18n-html="profile.org">アントレプレナーシップ部<br>部長</span>
                         </div>
                         <div class="data-block">
                             <span class="data-label">Hobbies</span>
-                            <span class="data-value">プログラミング / デザイン / 旅行 / 人と話すこと</span>
+                            <span class="data-value" data-i18n="profile.hobbies">プログラミング / デザイン / 旅行 / 人と話すこと</span>
                         </div>
                     </div>
 
                     <div class="data-block full-width" style="margin-top: 30px;">
                         <span class="data-label">Achievements</span>
                         <div class="achievements-wrap">
-                            <span class="pill">Ezofrogs 6期生 (2026)</span>
-                            <span class="pill">Ent-X 特別賞 (2026)</span>
-                            <span class="pill">高専チャンネル出演 (2026)</span>
-                            <span class="pill">アントレ部設立 (2024)</span>
-                            <span class="pill">タイ短期留学 (2024)</span>
+                            <span class="pill" data-i18n="ach.ezofrogs">Ezofrogs 6期生 (2026)</span>
+                            <span class="pill" data-i18n="ach.entx">Ent-X 特別賞 (2026)</span>
+                            <span class="pill" data-i18n="ach.kosen">高専チャンネル出演 (2026)</span>
+                            <span class="pill" data-i18n="ach.club">アントレ部設立 (2024)</span>
+                            <span class="pill" data-i18n="ach.thai">タイ短期留学 (2024)</span>
                         </div>
                     </div>
                 </div>
@@ -141,8 +148,8 @@
                         </div>
                         <div class="profile-video-info">
                             <span class="video-label">[ Featured Video ]</span>
-                            <h3 class="video-title">YouTube「みんなの高専チャンネル」にて釧路高専生としての1日密着動画に出演</h3>
-                            <p class="video-desc">釧路工業高等専門学校での学生生活、アントレ部設立や活動に懸ける想いを取材していただきました。日々の学修から活動の舞台裏までが密着されています。</p>
+                            <h3 class="video-title" data-i18n="video.title">YouTube「みんなの高専チャンネル」にて釧路高専生としての1日密着動画に出演</h3>
+                            <p class="video-desc" data-i18n="video.desc">釧路工業高等専門学校での学生生活、アントレ部設立や活動に懸ける想いを取材していただきました。日々の学修から活動の舞台裏までが密着されています。</p>
                         </div>
                     </a>
                 </div>
@@ -161,26 +168,26 @@
             <!-- Core Value Cards -->
             <div class="services-grid">
                 <div class="service-card">
-                    <h3 class="service-title">アプリ・プロトタイプ開発支援</h3>
-                    <p class="service-desc">
+                    <h3 class="service-title" data-i18n="srv.1.title">アプリ・プロトタイプ開発支援</h3>
+                    <p class="service-desc" data-i18n="srv.1.desc">
                         Swiftを用いたiOSアプリ開発や、Arduinoなどのマイコンを使用した制御プログラミングなど、アイデアを実際に動くアプリやプロトタイプ（試作品）の形に具現化します。</p>
                 </div>
                 <div class="service-card">
-                    <h3 class="service-title">資料デザイン ＆ 簡易Web制作</h3>
-                    <p class="service-desc">
+                    <h3 class="service-title" data-i18n="srv.2.title">資料デザイン ＆ 簡易Web制作</h3>
+                    <p class="service-desc" data-i18n="srv.2.desc">
                         ビジネスプレゼンの資料作成や、このポートフォリオのようなシンプルなWebサイトの制作など、基礎的なデザインと構築が可能です。情報のわかりやすさを意識したスライドデザインや、HTML/CSSを用いた簡単なWeb実装に対応します。
                     </p>
                 </div>
                 <div class="service-card">
-                    <h3 class="service-title">イベント企画 ＆ 組織創出</h3>
-                    <p class="service-desc">
+                    <h3 class="service-title" data-i18n="srv.3.title">イベント企画 ＆ 組織創出</h3>
+                    <p class="service-desc" data-i18n="srv.3.desc">
                         釧路高専アントレプレナーシップ部の部長として、組織の運営に深く携わってきました。このノウハウを活かし、イベントの共同企画や、他コミュニティ・企業様とのコラボレーション等のご連絡をお待ちしております。人を巻き込み、熱量ある企画をゼロから形にします。</p>
                 </div>
             </div>
 
             <!-- Compact Technical Stack (Integrated elegantly below) -->
             <div class="skills-compact-wrap">
-                <h4 class="compact-skills-title">Technical Stack & Expertises</h4>
+                <h4 class="compact-skills-title">Technical Stack &amp; Expertises</h4>
                 <div class="compact-skills-groups">
                     <!-- Software Category Card -->
                     <div class="compact-skill-category">
@@ -191,19 +198,19 @@
                         <div class="skill-items">
                             <div class="skill-item">
                                 <span class="skill-name">Swift (iOS)</span>
-                                <span class="skill-desc">iPhoneなどのアプリ開発や、実際に手元で動かせる試作品（モック）の作成</span>
+                                <span class="skill-desc" data-i18n="skill.swift">iPhoneなどのアプリ開発や、実際に手元で動かせる試作品（モック）の作成</span>
                             </div>
                             <div class="skill-item">
                                 <span class="skill-name">App Development</span>
-                                <span class="skill-desc">頭の中のアイデアを、実際に動くアプリやシステムの形に具現化</span>
+                                <span class="skill-desc" data-i18n="skill.app">頭の中のアイデアを、実際に動くアプリやシステムの形に具現化</span>
                             </div>
                             <div class="skill-item">
                                 <span class="skill-name">HTML / CSS</span>
-                                <span class="skill-desc">スマートフォンやパソコンの表示に対応した、綺麗なWebサイト構築</span>
+                                <span class="skill-desc" data-i18n="skill.web">スマートフォンやパソコンの表示に対応した、綺麗なWebサイト構築</span>
                             </div>
                             <div class="skill-item">
                                 <span class="skill-name">Arduino Programming</span>
-                                <span class="skill-desc">センサーやモーターを動かす電子工作・ハードウェアの制御</span>
+                                <span class="skill-desc" data-i18n="skill.arduino">センサーやモーターを動かす電子工作・ハードウェアの制御</span>
                             </div>
                         </div>
                     </div>
@@ -217,7 +224,7 @@
                         <div class="skill-items">
                             <div class="skill-item">
                                 <span class="skill-name">UI/UX Design</span>
-                                <span class="skill-desc">使う人が迷わず、心地よくスムーズに操作できる画面や体験の設計</span>
+                                <span class="skill-desc" data-i18n="skill.uiux">使う人が迷わず、心地よくスムーズに操作できる画面や体験の設計</span>
                             </div>
                         </div>
                     </div>
@@ -231,15 +238,15 @@
                         <div class="skill-items">
                             <div class="skill-item">
                                 <span class="skill-name">Management</span>
-                                <span class="skill-desc">部活動やイベントなどの企画から組織の運営</span>
+                                <span class="skill-desc" data-i18n="skill.mgmt">部活動やイベントなどの企画から組織の運営</span>
                             </div>
                             <div class="skill-item">
                                 <span class="skill-name">Team Building</span>
-                                <span class="skill-desc">ものづくりやビジネスコンテストに向け、お互いの強みを活かせる関係作り</span>
+                                <span class="skill-desc" data-i18n="skill.team">ものづくりやビジネスコンテストに向け、お互いの強みを活かせる関係作り</span>
                             </div>
                             <div class="skill-item">
                                 <span class="skill-name">Contest Experience</span>
-                                <span class="skill-desc">ビジネスコンテストでのアイデア提案から、スライドを用いた発表（ピッチ）の経験</span>
+                                <span class="skill-desc" data-i18n="skill.contest">ビジネスコンテストでのアイデア提案から、スライドを用いた発表（ピッチ）の経験</span>
                             </div>
                         </div>
                     </div>
@@ -254,12 +261,12 @@
             <span class="section-tag text-center" style="display: block;">[ 03 / VISION ]</span>
             <h2 class="section-title">My Vision</h2>
             
-            <div class="vision-lead">
+            <div class="vision-lead" data-i18n-html="vision.lead">
                 <span>テクノロジーを用いて、</span><br class="mobile-hidden">
                 <span>次世代のエンターテインメントを生み出したい。</span>
             </div>
             
-            <p class="vision-text">
+            <p class="vision-text" data-i18n-html="vision.text">
                 <span>ディズニーのように、訪れたすべての人が笑顔になる。</span><span>そんな体験を自分の手で創ることが、僕の夢です。</span><br><br>
                 <span>今はAIやサブスクなど、</span><span>家の中で簡単にエンタメを消費できる時代だからこそ、</span><br class="mobile-hidden">
                 <span>これからはもっと外に出て、</span><span class="text-black">実際に体験することがより大きな価値になる</span><span>と信じています。</span><br>
@@ -288,7 +295,7 @@
                         <div class="timeline-item">
                             <div class="item-month">05</div>
                             <div class="item-content">
-                                <h3 class="item-title">新潟県新潟市に生まれる</h3>
+                                <h3 class="item-title" data-i18n="tl.2008.title">新潟県新潟市に生まれる</h3>
                             </div>
                         </div>
                     </div>
@@ -301,21 +308,21 @@
                         <div class="timeline-item">
                             <div class="item-month">04</div>
                             <div class="item-content">
-                                <h3 class="item-title">釧路工業高等専門学校に2次募集で入学</h3>
+                                <h3 class="item-title" data-i18n="tl.2024.04.title">釧路工業高等専門学校に2次募集で入学</h3>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="item-month">08</div>
                             <div class="item-content">
-                                <h3 class="item-title">タイへ1週間の短期留学</h3>
-                                <p class="item-desc">異文化に触れ、グローバルな視点を得る。</p>
+                                <h3 class="item-title" data-i18n="tl.2024.08.title">タイへ1週間の短期留学</h3>
+                                <p class="item-desc" data-i18n="tl.2024.08.desc">異文化に触れ、グローバルな視点を得る。</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="item-month">11</div>
                             <div class="item-content">
-                                <h3 class="item-title">アントレプレナーシップ同好会設立</h3>
-                                <p class="item-desc">自ら組織を立ち上げ、新たな挑戦の場を創出。</p>
+                                <h3 class="item-title" data-i18n="tl.2024.11.title">アントレプレナーシップ同好会設立</h3>
+                                <p class="item-desc" data-i18n="tl.2024.11.desc">自ら組織を立ち上げ、新たな挑戦の場を創出。</p>
                             </div>
                         </div>
                     </div>
@@ -328,8 +335,8 @@
                         <div class="timeline-item">
                             <div class="item-month">10</div>
                             <div class="item-content">
-                                <h3 class="item-title">ビジネスコンテスト「Ent-X」開発チーム選抜</h3>
-                                <p class="item-desc">最先端の技術とビジネスの融合に挑む。</p>
+                                <h3 class="item-title" data-i18n="tl.2025.10.title">ビジネスコンテスト「Ent-X」開発チーム選抜</h3>
+                                <p class="item-desc" data-i18n="tl.2025.10.desc">最先端の技術とビジネスの融合に挑む。</p>
                             </div>
                         </div>
                     </div>
@@ -342,21 +349,21 @@
                         <div class="timeline-item">
                             <div class="item-month">01</div>
                             <div class="item-content">
-                                <h3 class="item-title">「みんなの高専チャンネル」1日密着動画に出演</h3>
+                                <h3 class="item-title" data-i18n="tl.2026.01.title">「みんなの高専チャンネル」1日密着動画に出演</h3>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="item-month">03</div>
                             <div class="item-content">
-                                <h3 class="item-title">ビジネスコンテスト「Ent-X」特別賞受賞</h3>
-                                <p class="item-desc">これまでの活動が評価され、一つの成果を収める。</p>
+                                <h3 class="item-title" data-i18n="tl.2026.03.title">ビジネスコンテスト「Ent-X」特別賞受賞</h3>
+                                <p class="item-desc" data-i18n="tl.2026.03.desc">これまでの活動が評価され、一つの成果を収める。</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="item-month">06</div>
                             <div class="item-content">
-                                <h3 class="item-title">イノベーター育成プログラム「Ezofrogs」6期生選抜</h3>
-                                <p class="item-desc">選抜プログラムを突破し、未来を拓くイノベーション創出活動を開始。</p>
+                                <h3 class="item-title" data-i18n="tl.2026.06.title">イノベーター育成プログラム「Ezofrogs」6期生選抜</h3>
+                                <p class="item-desc" data-i18n="tl.2026.06.desc">選抜プログラムを突破し、未来を拓くイノベーション創出活動を開始。</p>
                             </div>
                         </div>
                     </div>
@@ -382,11 +389,8 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category">Product Development</span>
-                        <h3 class="project-title">Ent-X / ハナビト</h3>
-                        <p class="project-desc">次世代学習アプリ『ハナビト』の開発。ユーザー体験を重視したインターフェースと、学習効率を最大化するシステムを構築。</p>
-                        <!-- <div class="project-links">
-                            <a href="https://github.com/kuto888885" target="_blank" class="project-link-btn">View Code <i class="fa-brands fa-github"></i></a>
-                        </div> -->
+                        <h3 class="project-title" data-i18n="proj.1.title">Ent-X / ハナビト</h3>
+                        <p class="project-desc" data-i18n="proj.1.desc">次世代学習アプリ『ハナビト』の開発。ユーザー体験を重視したインターフェースと、学習効率を最大化するシステムを構築。</p>
                     </div>
                 </div>
 
@@ -400,8 +404,8 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category">Community Design</span>
-                        <h3 class="project-title">釧路高専アントレプレナーシップ部</h3>
-                        <p class="project-desc">部内でのワークショップやビジネスコンテストの開催、地域の起業家を招いた勉強会、そして部員主体で地域企業と連携する「Your Fun
+                        <h3 class="project-title" data-i18n="proj.2.title">釧路高専アントレプレナーシップ部</h3>
+                        <p class="project-desc" data-i18n="proj.2.desc">部内でのワークショップやビジネスコンテストの開催、地域の起業家を招いた勉強会、そして部員主体で地域企業と連携する「Your Fun
                             Club」の運営など多角的に活動。他高専との交流も行い、釧路から日本、そして世界で「夢を叶える人材」の輩出を目指しています。交流会・コラボ等のご連絡もお待ちしています。</p>
                         <div class="project-links">
                             <a href="https://www.instagram.com/nitkc_entrepreneur?igsh=Y2YzdHVla2ZhY3V6&utm_source=qr"
@@ -421,8 +425,8 @@
                     </div>
                     <div class="project-info">
                         <span class="project-category">Graphic Design</span>
-                        <h3 class="project-title">自己ブランディングのための自作名刺デザイン</h3>
-                        <p class="project-desc">自身の二面性（アイデンティティ）を表現するために、レイアウト構成からアバターイラスト作成、ロゴ配置まで一貫して自身で手がけたオリジナル名刺。釧路高専の学生としてのフォーマルな「表面（伝統的な明朝体）」と、自身が部長を務めるアントレプレナーシップ部としてのカジュアルな「裏面（カラフルなロゴと親しみやすいイラスト）」を併せ持ち、渡す相手や状況に応じて使い分けられるデザインに仕上げました。</p>
+                        <h3 class="project-title" data-i18n="proj.3.title">自己ブランディングのための自作名刺デザイン</h3>
+                        <p class="project-desc" data-i18n="proj.3.desc">自身の二面性（アイデンティティ）を表現するために、レイアウト構成からアバターイラスト作成、ロゴ配置まで一貫して自身で手がけたオリジナル名刺。釧路高専の学生としてのフォーマルな「表面（伝統的な明朝体）」と、自身が部長を務めるアントレプレナーシップ部としてのカジュアルな「裏面（カラフルなロゴと親しみやすいイラスト）」を併せ持ち、渡す相手や状況に応じて使い分けられるデザインに仕上げました。</p>
                     </div>
                 </div>
 
@@ -430,7 +434,7 @@
         </div>
     </section>
 
-    <!-- Activity Gallery Section [05.5/GALLERY] -->
+    <!-- Activity Gallery Section [06/GALLERY] -->
     <section id="gallery" class="modern-section bg-gray">
         <div class="section-inner">
             <span class="section-tag">[ 06 / GALLERY ]</span>
@@ -443,7 +447,7 @@
                             <img src="images/IMG_2407.jpeg" alt="タイ短期留学" loading="lazy" decoding="async">
                         </picture>
                     </div>
-                    <div class="gallery-caption">タイ短期留学 (2024.08)</div>
+                    <div class="gallery-caption" data-i18n="gal.1">タイ短期留学 (2024.08)</div>
                 </div>
                 <div class="gallery-item">
                     <div class="gallery-img-wrap">
@@ -452,7 +456,7 @@
                             <img src="images/IMG_2731.JPG" alt="Ent-X 登壇・受賞" loading="lazy" decoding="async">
                         </picture>
                     </div>
-                    <div class="gallery-caption">Ent-X 特別賞受賞 (2026.03)</div>
+                    <div class="gallery-caption" data-i18n="gal.2">Ent-X 特別賞受賞 (2026.03)</div>
                 </div>
                 <div class="gallery-item">
                     <div class="gallery-img-wrap">
@@ -461,7 +465,7 @@
                             <img src="images/IMG_1838.jpeg" alt="部活動勉強会" loading="lazy" decoding="async">
                         </picture>
                     </div>
-                    <div class="gallery-caption">アントレ部 勉強会開催</div>
+                    <div class="gallery-caption" data-i18n="gal.3">アントレ部 勉強会開催</div>
                 </div>
                 <div class="gallery-item">
                     <div class="gallery-img-wrap">
@@ -470,7 +474,7 @@
                             <img src="images/IMG_3749.JPG" alt="チーム会議" loading="lazy" decoding="async">
                         </picture>
                     </div>
-                    <div class="gallery-caption">アントレ部 地域活動</div>
+                    <div class="gallery-caption" data-i18n="gal.4">アントレ部 地域活動</div>
                 </div>
             </div>
         </div>
@@ -486,39 +490,38 @@
                 <a href="https://www.ezofrogs.com/post/%E9%80%9F%E5%A0%B1%EF%BC%81ezofrogs6%E6%9C%9F%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E6%B1%BA%E5%AE%9A%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F" target="_blank" class="news-item">
                     <span class="news-date">2026.06</span>
                     <span class="news-category">Selection</span>
-                    <h3 class="news-title">北海道の学生発イノベーター育成プログラム「Ezofrogs」6期生に選抜 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.72rem; margin-left: 6px; color: var(--text-light);"></i></h3>
+                    <h3 class="news-title" data-i18n-html="news.1">北海道の学生発イノベーター育成プログラム「Ezofrogs」6期生に選抜 <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.72rem; margin-left: 6px; color: var(--text-light);"></i></h3>
                 </a>
                 <div class="news-item">
                     <span class="news-date">2026.03</span>
                     <span class="news-category">Award</span>
-                    <h3 class="news-title">ビジネスコンテスト「Ent-X」開発チームとして特別賞を受賞</h3>
+                    <h3 class="news-title" data-i18n="news.2">ビジネスコンテスト「Ent-X」開発チームとして特別賞を受賞</h3>
                 </div>
                 <div class="news-item">
                     <span class="news-date">2024.11</span>
                     <span class="news-category">Activities</span>
-                    <h3 class="news-title">釧路工業高等専門学校にてアントレプレナーシップ同好会を設立・代表に就任</h3>
+                    <h3 class="news-title" data-i18n="news.3">釧路工業高等専門学校にてアントレプレナーシップ同好会を設立・代表に就任</h3>
                 </div>
             </div>
 
-            
         </div>
     </section>
 
 
-    <!-- Footer / Contact [07/CONTACT] -->
+    <!-- Footer / Contact [08/CONTACT] -->
     <footer id="contact" class="modern-footer">
         <div class="section-inner">
             <span class="section-tag">[ 08 / CONTACT ]</span>
             <h2 class="footer-title">Let's build something together.</h2>
-            <p class="footer-desc">プロジェクトの相談や、お仕事の依頼などお気軽にお問い合わせください。</p>
+            <p class="footer-desc" data-i18n="contact.desc">プロジェクトの相談や、お仕事の依頼などお気軽にお問い合わせください。</p>
 
             <!-- Google Form Contact Action -->
             <div class="contact-action-wrap">
                 <a href="https://forms.gle/eccWWnKDYEFJJd6Z7" target="_blank" rel="noopener noreferrer" class="contact-googleform-btn">
-                    <span>お問い合わせフォームを開く</span>
+                    <span data-i18n="contact.btn">お問い合わせフォームを開く</span>
                     <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </a>
-                <p class="contact-note">※ Googleフォームの入力画面が別タブで開きます。お仕事のご依頼やプロジェクトのご相談など、お気軽にお問い合わせください。</p>
+                <p class="contact-note" data-i18n="contact.note">※ Googleフォームの入力画面が別タブで開きます。お仕事のご依頼やプロジェクトのご相談など、お気軽にお問い合わせください。</p>
             </div>
 
             <div class="footer-links">
@@ -546,7 +549,7 @@
         </div>
     </footer>
 
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
 </body>
 
 </html>
