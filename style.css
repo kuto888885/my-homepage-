@@ -386,6 +386,7 @@ body {
     font-weight: 700;
     line-height: 0.96;
     letter-spacing: 0.02em;
+    text-indent: -0.055em;
     color: var(--ink-main);
     margin-bottom: 0;
     opacity: 0;
@@ -400,6 +401,7 @@ body {
     font-size: clamp(1.5rem, 3.2vw, 2.2rem);
     font-weight: 700;
     letter-spacing: 0.3em;
+    text-indent: 0;
     color: var(--ink-muted);
     margin-top: 22px;
     opacity: 0;
@@ -1437,6 +1439,10 @@ body {
     .hero-content {
         align-items: center;
         text-align: center;
+    }
+
+    .hero-title {
+        text-indent: 0;
     }
 
     .hero-divider {
