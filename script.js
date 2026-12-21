@@ -147,6 +147,7 @@ const setupMagneticButtons = () => {
 // ===== 6. オーロラ背景のゆるやかなスクロール連動（色相は崩さず奥行きのみ演出） =====
 const setupAuroraParallax = () => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (window.matchMedia('(max-width: 1024px)').matches) return;
     const orbs = document.querySelectorAll('.aurora-orb');
     if (!orbs.length) return;
 

@@ -39,14 +39,7 @@
 html {
     scroll-behavior: smooth;
     min-height: 100%;
-    background-color: #FFF5EE;
-    background-image:
-        radial-gradient(ellipse 90% 45% at 8% 0%, rgba(255, 86, 82, 0.36) 0%, transparent 65%),
-        radial-gradient(ellipse 90% 45% at 92% 0%, rgba(26, 152, 255, 0.34) 0%, transparent 65%),
-        radial-gradient(ellipse 90% 45% at 88% 100%, rgba(0, 224, 198, 0.38) 0%, transparent 65%),
-        radial-gradient(ellipse 90% 45% at 12% 100%, rgba(255, 202, 36, 0.40) 0%, transparent 65%),
-        linear-gradient(135deg, #FFF9F5 0%, #FFFDF4 36%, #F3FDFF 72%, #F9F7FF 100%);
-    background-repeat: no-repeat;
+    background-color: var(--bg-paper);
 }
 
 body {
@@ -2029,6 +2022,26 @@ body {
    RESPONSIVE
    ========================================================================== */
 @media (max-width: 1024px) {
+    /* iOS Safari: avoid position:fixed clipping behind status bar & floating bottom bar */
+    .aurora-canvas {
+        position: absolute;
+        inset: 0;
+        top: 0;
+        bottom: 0;
+        background:
+            radial-gradient(ellipse 95% 18% at 10% 3%, rgba(255, 86, 82, 0.34) 0%, transparent 68%),
+            radial-gradient(ellipse 95% 18% at 90% 5%, rgba(26, 152, 255, 0.32) 0%, transparent 68%),
+            radial-gradient(ellipse 95% 22% at 14% 28%, rgba(255, 202, 36, 0.32) 0%, transparent 68%),
+            radial-gradient(ellipse 95% 22% at 88% 42%, rgba(0, 224, 198, 0.32) 0%, transparent 68%),
+            radial-gradient(ellipse 95% 22% at 12% 64%, rgba(255, 92, 162, 0.26) 0%, transparent 68%),
+            radial-gradient(ellipse 95% 22% at 88% 82%, rgba(26, 152, 255, 0.28) 0%, transparent 68%),
+            linear-gradient(180deg, #FFF7F2 0%, #FFFDF4 28%, #F3FDFF 58%, #FAF7FF 85%, #FFF8F4 100%);
+    }
+
+    .aurora-orb {
+        display: none;
+    }
+
     .profile-layout-grid {
         grid-template-columns: 1fr;
         gap: 48px;
