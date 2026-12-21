@@ -278,22 +278,31 @@ const I18N_EN = {
     'contact.card3.title': 'Project & Work Requests',
     'contact.card3.desc': 'App & prototype development, pitch deck / web design, event planning, or speaking inquiries.',
     'contact.btn': 'Join the Team / Open Contact Form',
-    'contact.note': '* Opens Google Form in a new tab. Even a casual "I\'d love to chat" or "I want to help out" is warmly welcome—feel free to reach out via DM or email too!'
+    'contact.note': '* Opens Google Form in a new tab. Even a casual "I\'d love to chat" or "I want to help out" is warmly welcome—feel free to reach out via DM or email too!',
+
+    'alt.featuredVideo': 'Featured on Minna no KOSEN Channel documentary',
+    'alt.visionImage': 'DREAM EXPO — A theme park where everyone is the protagonist',
+    'alt.dreamPanorama': 'DREAM EXPO world panorama',
+    'alt.businessCard': 'Kushiro KOSEN & Entrepreneurship Club original business card design'
 };
 
 const setupLanguageSwitch = () => {
     const buttons = document.querySelectorAll('.lang-btn');
     if (!buttons.length) return;
 
-    // 初期の日本語テキスト／HTMLを保持
+    // 初期の日本語テキスト／HTML／altを保持
     const jaTextCache = new Map();
     const jaHtmlCache = new Map();
+    const jaAltCache = new Map();
 
     document.querySelectorAll('[data-i18n]').forEach(el => {
         jaTextCache.set(el, el.textContent);
     });
     document.querySelectorAll('[data-i18n-html]').forEach(el => {
         jaHtmlCache.set(el, el.innerHTML);
+    });
+    document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+        jaAltCache.set(el, el.getAttribute('alt') || '');
     });
 
     const applyLang = (lang, persist = true) => {
@@ -308,6 +317,11 @@ const setupLanguageSwitch = () => {
         document.querySelectorAll('[data-i18n-html]').forEach(el => {
             const key = el.getAttribute('data-i18n-html');
             el.innerHTML = isEn && I18N_EN[key] ? I18N_EN[key] : jaHtmlCache.get(el);
+        });
+
+        document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+            const key = el.getAttribute('data-i18n-alt');
+            el.setAttribute('alt', isEn && I18N_EN[key] ? I18N_EN[key] : jaAltCache.get(el));
         });
 
         buttons.forEach(btn => {
