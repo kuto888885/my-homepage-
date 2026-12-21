@@ -38,12 +38,21 @@
 
 html {
     scroll-behavior: smooth;
-    background-color: var(--bg-paper);
+    min-height: 100%;
+    background-color: #FFF5EE;
+    background-image:
+        radial-gradient(ellipse 90% 45% at 8% 0%, rgba(255, 86, 82, 0.36) 0%, transparent 65%),
+        radial-gradient(ellipse 90% 45% at 92% 0%, rgba(26, 152, 255, 0.34) 0%, transparent 65%),
+        radial-gradient(ellipse 90% 45% at 88% 100%, rgba(0, 224, 198, 0.38) 0%, transparent 65%),
+        radial-gradient(ellipse 90% 45% at 12% 100%, rgba(255, 202, 36, 0.40) 0%, transparent 65%),
+        linear-gradient(135deg, #FFF9F5 0%, #FFFDF4 36%, #F3FDFF 72%, #F9F7FF 100%);
+    background-repeat: no-repeat;
 }
 
 body {
     font-family: var(--font-sans);
     font-weight: 400;
+    min-height: 100dvh;
     background-color: transparent;
     color: var(--ink-main);
     line-height: 1.75;
@@ -62,8 +71,8 @@ body {
    ========================================================================== */
 .aurora-canvas {
     position: fixed;
-    top: calc(-1 * env(safe-area-inset-top, 0px) - 140px);
-    bottom: calc(-1 * env(safe-area-inset-bottom, 0px) - 140px);
+    top: calc(-1 * env(safe-area-inset-top, 0px) - 200px);
+    bottom: calc(-1 * env(safe-area-inset-bottom, 0px) - 200px);
     left: 0;
     right: 0;
     z-index: -1;
