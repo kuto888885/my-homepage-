@@ -2043,6 +2043,10 @@ body {
         display: none;
     }
 
+    .modern-header.scrolled {
+        background: linear-gradient(180deg, #FFFBF5 0%, rgba(255, 251, 245, 0.94) 65%, rgba(255, 251, 245, 0.86) 100%);
+    }
+
     .profile-layout-grid {
         grid-template-columns: 1fr;
         gap: 48px;
