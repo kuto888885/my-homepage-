@@ -4,13 +4,13 @@
    ========================================================================== */
 
 :root {
-    /* Vivid Bright Canvas & High-Contrast Crisp Ink */
+    /* Vivid Bright Canvas & Harmonized Deep Ink (Soft, Crisp Readability) */
     --bg-paper: #FFFBF5;
-    --ink-main: #0D111C;
-    --ink-muted: #2B3346;
-    --ink-subtle: #4C556A;
-    --line: rgba(13, 17, 28, 0.16);
-    --line-strong: rgba(13, 17, 28, 0.34);
+    --ink-main: #131F38;
+    --ink-muted: #3F4C66;
+    --ink-subtle: #66738E;
+    --line: rgba(19, 31, 56, 0.10);
+    --line-strong: rgba(19, 31, 56, 0.26);
 
     /* Strong, Bright, Vivid Spectrum */
     --c-coral: #FF4D4D;
@@ -48,7 +48,9 @@ body {
     min-height: 100dvh;
     background-color: transparent;
     color: var(--ink-main);
-    line-height: 1.75;
+    line-height: 1.92;
+    letter-spacing: 0.03em;
+    font-feature-settings: "palt" 1;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     position: relative;
@@ -72,12 +74,24 @@ body {
     overflow: hidden;
     pointer-events: none;
     background:
-        radial-gradient(ellipse 74% 64% at 8% 12%, rgba(255, 86, 82, 0.36) 0%, transparent 60%),
-        radial-gradient(ellipse 72% 64% at 92% 14%, rgba(26, 152, 255, 0.34) 0%, transparent 60%),
-        radial-gradient(ellipse 72% 60% at 84% 86%, rgba(0, 224, 198, 0.38) 0%, transparent 60%),
-        radial-gradient(ellipse 70% 62% at 14% 86%, rgba(255, 202, 36, 0.40) 0%, transparent 60%),
-        radial-gradient(ellipse 62% 54% at 50% 50%, rgba(255, 92, 162, 0.14) 0%, transparent 66%),
+        radial-gradient(ellipse 74% 64% at 8% 12%, rgba(255, 86, 82, 0.34) 0%, transparent 60%),
+        radial-gradient(ellipse 72% 64% at 92% 14%, rgba(26, 152, 255, 0.32) 0%, transparent 60%),
+        radial-gradient(ellipse 72% 60% at 84% 86%, rgba(0, 224, 198, 0.36) 0%, transparent 60%),
+        radial-gradient(ellipse 70% 62% at 14% 86%, rgba(255, 202, 36, 0.38) 0%, transparent 60%),
+        radial-gradient(ellipse 62% 54% at 50% 50%, rgba(255, 92, 162, 0.13) 0%, transparent 66%),
         linear-gradient(135deg, #FFF9F5 0%, #FFFDF4 36%, #F3FDFF 72%, #F9F7FF 100%);
+}
+
+/* Soft-light matte paper grain (adds tactile warmth without darkening) */
+.aurora-canvas::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.22;
+    mix-blend-mode: soft-light;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 260px 260px;
 }
 
 .aurora-orb {
@@ -795,10 +809,10 @@ body {
 .service-card:nth-child(3) .service-title::after { background: var(--c-coral); }
 
 .service-desc {
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     font-weight: 400;
     color: var(--ink-muted);
-    line-height: 1.9;
+    line-height: 2;
 }
 
 /* Technical Stack */
@@ -955,7 +969,7 @@ body {
     isolation: isolate;
     border-radius: 20px;
     background-color: transparent;
-    box-shadow: 0 32px 76px -26px rgba(16, 21, 34, 0.22);
+    box-shadow: 0 28px 68px -28px rgba(19, 31, 56, 0.18);
     transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -1142,10 +1156,10 @@ body {
     overflow: hidden;
     isolation: isolate;
     aspect-ratio: 16 / 9;
-    border-radius: 16px;
-    box-shadow: 0 24px 56px -22px rgba(17, 21, 32, 0.22);
+    border-radius: 18px;
+    box-shadow: 0 22px 52px -26px rgba(19, 31, 56, 0.17);
     background-color: transparent;
-    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .project-image.bg-white {
@@ -1538,10 +1552,10 @@ body {
 }
 
 .project-desc {
-    font-size: 0.9rem;
+    font-size: 0.92rem;
     font-weight: 400;
     color: var(--ink-muted);
-    line-height: 1.9;
+    line-height: 2;
 }
 
 .project-links {
@@ -1588,8 +1602,8 @@ body {
     overflow: hidden;
     isolation: isolate;
     border-radius: 18px;
-    box-shadow: 0 26px 56px -22px rgba(16, 21, 34, 0.22);
-    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 22px 52px -26px rgba(19, 31, 56, 0.17);
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gallery-img-wrap img {
