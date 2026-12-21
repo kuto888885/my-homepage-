@@ -2029,13 +2029,14 @@ body {
         top: 0;
         bottom: 0;
         background:
-            radial-gradient(ellipse 95% 18% at 10% 3%, rgba(255, 86, 82, 0.34) 0%, transparent 68%),
-            radial-gradient(ellipse 95% 18% at 90% 5%, rgba(26, 152, 255, 0.32) 0%, transparent 68%),
+            linear-gradient(180deg, #FFFBF5 0px, rgba(255, 251, 245, 0.85) 32px, rgba(255, 251, 245, 0) 140px),
+            radial-gradient(ellipse 95% 18% at 10% 4%, rgba(255, 86, 82, 0.36) 0%, transparent 68%),
+            radial-gradient(ellipse 95% 18% at 90% 6%, rgba(26, 152, 255, 0.34) 0%, transparent 68%),
             radial-gradient(ellipse 95% 22% at 14% 28%, rgba(255, 202, 36, 0.32) 0%, transparent 68%),
             radial-gradient(ellipse 95% 22% at 88% 42%, rgba(0, 224, 198, 0.32) 0%, transparent 68%),
             radial-gradient(ellipse 95% 22% at 12% 64%, rgba(255, 92, 162, 0.26) 0%, transparent 68%),
             radial-gradient(ellipse 95% 22% at 88% 82%, rgba(26, 152, 255, 0.28) 0%, transparent 68%),
-            linear-gradient(180deg, #FFF7F2 0%, #FFFDF4 28%, #F3FDFF 58%, #FAF7FF 85%, #FFF8F4 100%);
+            linear-gradient(180deg, #FFFBF5 0%, #FFFDF4 28%, #F3FDFF 58%, #FAF7FF 85%, #FFF8F4 100%);
     }
 
     .aurora-orb {
