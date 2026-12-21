@@ -38,12 +38,13 @@
 
 html {
     scroll-behavior: smooth;
+    background-color: var(--bg-paper);
 }
 
 body {
     font-family: var(--font-sans);
     font-weight: 400;
-    background-color: var(--bg-paper);
+    background-color: transparent;
     color: var(--ink-main);
     line-height: 1.75;
     overflow-x: hidden;
@@ -61,7 +62,10 @@ body {
    ========================================================================== */
 .aurora-canvas {
     position: fixed;
-    inset: 0;
+    top: calc(-1 * env(safe-area-inset-top, 0px) - 140px);
+    bottom: calc(-1 * env(safe-area-inset-bottom, 0px) - 140px);
+    left: 0;
+    right: 0;
     z-index: -1;
     overflow: hidden;
     pointer-events: none;
@@ -146,7 +150,8 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    height: var(--header-h);
+    height: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+    padding-top: env(safe-area-inset-top, 0px);
     z-index: 200;
     background: transparent;
     border-bottom: 1px solid transparent;
@@ -357,7 +362,8 @@ body {
    ========================================================================== */
 .modern-hero {
     min-height: 100vh;
-    padding: calc(var(--header-h) + 64px) var(--h-pad) 100px;
+    min-height: 100dvh;
+    padding: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 64px) var(--h-pad) calc(100px + env(safe-area-inset-bottom, 0px));
     display: flex;
     align-items: center;
     position: relative;
